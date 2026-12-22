@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b2e">
+  <meta name="description" content="Spyglass AI turns market signals into clearer business decisions.">
+  <title>Spyglass AI — Business intelligence, made clearer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Spyglass AI home">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="10.5" fill="none" stroke="currentColor" stroke-width="3"/><path d="m25 25 9 9" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M12 17h10M17 12v10" stroke="#42c5a0" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <span>spyglass<span class="brand-ai">AI</span><small>INTELLIGENCE WORKSPACE</small></span>
+      </a>
+      <div class="workspace-switch"><span class="workspace-avatar">S</span><span><b>Studio workspace</b><small>Founder preview</small></span><span class="chevron">⌄</span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-item" data-view="competitors"><span class="nav-icon">◎</span>Competitors</button>
+        <button class="nav-item" data-view="research"><span class="nav-icon">⌕</span>Research & insights</button>
+        <button class="nav-item" data-view="reports"><span class="nav-icon">▤</span>Reports</button>
+        <button class="nav-item" data-view="opportunities"><span class="nav-icon">↗</span>Opportunities</button>
+      </nav>
+      <div class="nav-label nav-label-lower">MANAGE</div>
+      <nav class="nav">
+        <button class="nav-item" data-view="integrations"><span class="nav-icon">⌘</span>Integrations</button>
+        <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span>Settings</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="plan-card"><span class="plan-icon">✦</span><b>Founder workspace</b><p>Full access for the founding team.</p><span class="plan-tag">FOUNDING TEAM</span></div>
+        <div class="profile"><span class="profile-avatar">S</span><span><b>Founder account</b><small>Workspace owner</small></span><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+        <div class="crumb">Workspace <span>/</span> <b id="crumbCurrent">Overview</b></div>
+        <div class="top-actions"><span class="preview-pill"><i></i> PREVIEW DATA</span><button class="icon-btn" aria-label="Notifications">♧</button><span class="top-avatar">S</span></div>
+      </header>
+
+      <section class="content">
+        <div class="view active" id="view-overview">
+          <div class="page-heading">
+            <div><div class="eyebrow">MONDAY, 22 DECEMBER 2026</div><h1>Good afternoon.</h1><p class="subheading">Here’s the landscape around your business.</p></div>
+            <button class="button button-primary" data-go="research"><span>＋</span> Start research</button>
+          </div>
+          <div class="notice"><span class="notice-mark">i</span><div><b>You're viewing preview data</b><p>These example metrics and activity are illustrative. Connect real data sources before making business decisions.</p></div><button class="notice-close" aria-label="Dismiss notice">×</button></div>
+          <div class="section-row"><div><h2>At a glance</h2><p class="muted">A snapshot of your tracked market.</p></div><span class="range-select">Last 30 days⌄</span></div>
+          <div class="metric-grid">
+            <article class="metric-card"><div class="metric-top"><span>Tracked competitors</span><span class="metric-symbol teal">◎</span></div><div class="metric-value">12</div><div class="metric-foot"><span class="neutral-change">Across 3 categories</span><span class="sparkline">⌁</span></div></article>
+            <article class="metric-card"><div class="metric-top"><span>Research notes</span><span class="metric-symbol violet">⌕</span></div><div class="metric-value">28</div><div class="metric-foot"><span class="positive">+6 this month</span><span class="sparkline">⌁</span></div></article>
+            <article class="metric-card"><div class="metric-top"><span>Open opportunities</span><span class="metric-symbol amber">↗</span></div><div class="metric-value">7</div><div class="metric-foot"><span class="neutral-change">2 high priority</span><span class="sparkline">⌁</span></div></article>
+            <article class="metric-card"><div class="metric-top"><span>Reports created</span><span class="metric-symbol blue">▤</span></div><div class="metric-value">9</div><div class="metric-foot"><span class="neutral-change">Updated recently</span><span class="sparkline">⌁</span></div></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel market-panel"><div class="panel-heading"><div><h2>Market watchlist</h2><p class="muted">Your selected competitor set</p></div><button class="text-button" data-go="competitors">View all →</button></div>
+              <div class="watchlist"><div class="watch-row"><span class="company-logo logo-a">N</span><div class="company-info"><b>Northstar Labs</b><small>Technology · SaaS</small></div><span class="status status-watch">Monitoring</span><span class="row-arrow">↗</span></div>
+              <div class="watch-row"><span class="company-logo logo-b">V</span><div class="company-info"><b>Vertex Systems</b><small>Technology · SaaS</small></div><span class="status status-watch">Monitoring</span><span class="row-arrow">↗</span></div>
+              <div class="watch-row"><span class="company-logo logo-c">P</span><div class="company-info"><b>Peak Digital</b><small>Consulting · Digital</small></div><span class="status status-review">Needs review</span><span class="row-arrow">↗</span></div>
+              <div class="watch-row"><span class="company-logo logo-d">A</span><div class="company-info"><b>Atlas Intelligence</b><small>Technology · Data</small></div><span class="status status-watch">Monitoring</span><span class="row-arrow">↗</span></div></div></article>
+            <article class="panel activity-panel"><div class="panel-heading"><div><h2>Recent activity</h2><p class="muted">Across your workspace</p></div><button class="more-btn">•••</button></div>
+              <div class="activity-list"><div class="activity-item"><span class="activity-dot dot-teal"></span><div><b>Competitor profile added</b><p>Northstar Labs added to watchlist</p><small>2 hours ago</small></div></div><div class="activity-item"><span class="activity-dot dot-violet"></span><div><b>Research note created</b><p>Pricing page observations</p><small>Yesterday</small></div></div><div class="activity-item"><span class="activity-dot dot-amber"></span><div><b>Opportunity updated</b><p>New market segment · High priority</p><small>2 days ago</small></div></div></div></article>
+          </div>
+          <div class="section-row lower-section"><div><h2>Priority opportunities</h2><p class="muted">Items that may deserve a closer look.</p></div><button class="text-button" data-go="opportunities">All opportunities →</button></div>
+          <div class="opportunity-preview"><div><span class="priority-dot high"></span><b>Underserved small-business segment</b><small>Potential market gap · Added 2 days ago</small></div><span class="priority-label">HIGH PRIORITY</span><span class="opportunity-status">In review</span></div>
+          <div class="opportunity-preview"><div><span class="priority-dot medium"></span><b>Competitor onboarding friction</b><small>Product experience · Added 5 days ago</small></div><span class="priority-label medium-label">MEDIUM</span><span class="opportunity-status">Open</span></div>
+        </div>
+
+        <div class="view" id="view-competitors">
+          <div class="page-heading"><div><div class="eyebrow">MARKET LANDSCAPE</div><h1>Competitors</h1><p class="subheading">Keep the companies that matter in clear view.</p></div><button class="button button-primary" id="addCompetitor">＋ Add competitor</button></div>
+          <div class="toolbar"><label class="searchbox">⌕ <input id="competitorSearch" placeholder="Search competitors..."></label><span class="range-select">All categories⌄</span></div>
+          <div class="panel table-panel"><table><thead><tr><th>COMPANY</th><th>CATEGORY</th><th>STATUS</th><th>LAST REVIEWED</th><th></th></tr></thead><tbody id="competitorRows"><tr><td><b>Northstar Labs</b><small>northstarlabs.example</small></td><td>Technology</td><td><span class="status status-watch">Monitoring</span></td><td>22 Dec 2026</td><td>···</td></tr><tr><td><b>Vertex Systems</b><small>vertexsystems.example</small></td><td>Technology</td><td><span class="status status-watch">Monitoring</span></td><td>20 Dec 2026</td><td>···</td></tr><tr><td><b>Peak Digital</b><small>peakdigital.example</small></td><td>Consulting</td><td><span class="status status-review">Needs review</span></td><td>18 Dec 2026</td><td>···</td></tr></tbody></table></div>
+          <p class="footnote">Sample competitor records. Sources and review timestamps should be verified when real research is connected.</p>
+        </div>
+
+        <div class="view" id="view-research">
+          <div class="page-heading"><div><div class="eyebrow">DISCOVER & UNDERSTAND</div><h1>Research & insights</h1><p class="subheading">Turn observations into structured thinking.</p></div></div>
+          <div class="research-layout"><div class="panel research-form"><h2>New research brief</h2><p class="muted">Define what you want to understand. This preview stores no research and does not call an AI model.</p><label>Research topic<input id="researchTopic" placeholder="e.g. Competitor pricing strategy"></label><label>Company or market<input id="researchSubject" placeholder="e.g. Northstar Labs"></label><label>What do you want to find out?<textarea id="researchQuestion" rows="5" placeholder="Describe the question, context and what a useful answer would include..."></textarea></label><button class="button button-primary" id="createBrief">Create research brief →</button><p class="form-hint" id="briefMessage">AI research is not connected yet.</p></div><div class="panel research-side"><span class="side-icon">✧</span><h2>Better questions. Clearer decisions.</h2><p>Organise your research before connecting live sources or an AI provider.</p><div class="side-check">✓ Define the question</div><div class="side-check">✓ Identify the subject</div><div class="side-check">✓ Record evidence and sources</div><div class="side-check">○ Generate and verify insights (future integration)</div></div></div>
+        </div>
+
+        <div class="view" id="view-reports">
+          <div class="page-heading"><div><div class="eyebrow">YOUR INTELLIGENCE LIBRARY</div><h1>Reports</h1><p class="subheading">A home for findings, comparisons and decisions.</p></div><button class="button button-primary" id="newReport">＋ New report</button></div>
+          <div class="report-grid"><article class="report-card"><span class="report-type">COMPETITOR REVIEW</span><span class="report-art">▤</span><h3>Quarterly competitor landscape</h3><p>Summary of positioning, offers and market observations.</p><div class="report-meta">Updated 18 Dec 2026 <span>Draft</span></div></article><article class="report-card"><span class="report-type">MARKET RESEARCH</span><span class="report-art purple">⌕</span><h3>Small business market notes</h3><p>Collected notes on customer needs and potential gaps.</p><div class="report-meta">Updated 12 Dec 2026 <span>Working</span></div></article><article class="report-card"><span class="report-type">STRATEGY</span><span class="report-art amber">↗</span><h3>Opportunity assessment</h3><p>Early-stage assessment of possible areas to explore.</p><div class="report-meta">Updated 08 Dec 2026 <span>Draft</span></div></article></div>
+        </div>
+
+        <div class="view" id="view-opportunities">
+          <div class="page-heading"><div><div class="eyebrow">POSSIBILITIES & NEXT STEPS</div><h1>Opportunities</h1><p class="subheading">Track the openings worth exploring.</p></div><button class="button button-primary" id="addOpportunity">＋ Add opportunity</button></div>
+          <div class="opportunity-list"><article class="op-card"><div><span class="priority-dot high"></span><b>Underserved small-business segment</b><p>Explore whether existing providers overlook smaller operators.</p><small>Market gap · Added 20 Dec 2026</small></div><span class="priority-label">HIGH</span><span class="op-state">In review</span></article><article class="op-card"><div><span class="priority-dot medium"></span><b>Competitor onboarding friction</b><p>Compare onboarding journeys and identify recurring pain points.</p><small>Product experience · Added 17 Dec 2026</small></div><span class="priority-label medium-label">MEDIUM</span><span class="op-state">Open</span></article><article class="op-card"><div><span class="priority-dot low"></span><b>Regional partnership channel</b><p>Investigate possible distribution partners in regional markets.</p><small>Partnerships · Added 15 Dec 2026</small></div><span class="priority-label low-label">LOW</span><span class="op-state">Exploring</span></article></div>
+        </div>
+
+        <div class="view" id="view-integrations">
+          <div class="page-heading"><div><div class="eyebrow">CONNECT YOUR STACK</div><h1>Integrations</h1><p class="subheading">Manage the services that power your workspace.</p></div></div>
+          <div class="integration-list"><article class="integration-card"><span class="integration-logo ai-logo">✧</span><div><h3>AI provider</h3><p>Connect a server-side model provider for assisted research and summaries.</p><small>API keys are stored in server environment variables, never in the browser.</small></div><span class="connection-state pending">NOT CONNECTED</span></article><article class="integration-card"><span class="integration-logo data-logo">▥</span><div><h3>Research sources</h3><p>Bring in verified sources and evidence with clear provenance.</p><small>Source integrations are not configured.</small></div><span class="connection-state pending">PLANNED</span></article><article class="integration-card"><span class="integration-logo pay-logo">$</span><div><h3>Subscription billing</h3><p>Stripe architecture is planned for paid customer workspaces.</p><small>Billing is not enabled. Do not accept payments yet.</small></div><span class="connection-state pending">NOT CONNECTED</span></article></div>
+        </div>
+
+        <div class="view" id="view-settings">
+          <div class="page-heading"><div><div class="eyebrow">WORKSPACE CONTROL</div><h1>Settings</h1><p class="subheading">Manage your workspace and account preferences.</p></div></div>
+          <div class="settings-grid"><article class="panel settings-card"><h2>Workspace details</h2><label>Workspace name<input value="Studio workspace"></label><label>Workspace type<input value="Founder workspace" disabled></label><p class="form-hint">Workspace settings are preview-only in this fresh UI foundation.</p></article><article class="panel settings-card"><h2>Access model</h2><div class="setting-line"><span>Founding team</span><b>4 seats planned</b></div><div class="setting-line"><span>Customer workspaces</span><b>Separate per customer</b></div><div class="setting-line"><span>Subscription billing</span><b>Not enabled</b></div><p class="form-hint">Founder seat limits will be scoped to the founder workspace only.</p></article></div>
+        </div>
+      </section>
+      <footer class="footer"><span>© 2026 Spyglass AI</span><span>Clarity for what comes next.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

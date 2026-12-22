@@ -1,0 +1,17 @@
+{
+  "name": "spyglass-ai",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node --check netlify/functions/api.mjs && node --check netlify/functions/health.mjs",
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/database": "latest"
+  },
+  "devDependencies": {
+    "netlify-cli": "^23.0.0"
+  }
+}
