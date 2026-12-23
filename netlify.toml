@@ -1,5 +1,6 @@
+
 [build]
-  publish = "public"
+  publish = "."
   command = "npm run build"
 
 [functions]
@@ -8,3 +9,13 @@
 
 [build.environment]
   NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/api/status"
+  to = "/.netlify/functions/api"
+  status = 200
+
+[[redirects]]
+  from = "/health"
+  to = "/.netlify/functions/health"
+  status = 200
