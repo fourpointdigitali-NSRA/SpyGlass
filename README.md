@@ -1,49 +1,129 @@
+
 # Spyglass AI 2.0
 
-A fresh, modular foundation for a business intelligence SaaS product.
+**Business intelligence. Competitive intelligence. Better decisions.**
 
-## Included in this fresh start
-- Responsive marketing site and application shell
-- Dashboard, competitor workspace, research, reports, opportunities and settings views
-- Clear demo/sample data labels (no fake live metrics)
-- Server-side Netlify Functions foundation
-- Provider-agnostic AI configuration status endpoint
-- Workspace-aware data model direction and founder access design notes
-- Stripe integration placeholders only; no live billing is enabled
+Spyglass AI is a business intelligence SaaS platform designed to help businesses understand competitors, discover opportunities and make smarter strategic decisions.
 
-## Important status
-This is a **development foundation**, not a production-ready SaaS yet. Authentication, database-backed customer isolation, AI calls, billing, email verification, password recovery, audit logging and security review must be completed and tested before public customer launch. The UI uses clearly marked local demo data until connected to real services.
+## Current Features
 
-## Local development
-1. Install Node.js 20 or later.
-2. Run `npm install`.
-3. Run `npm run build`.
-4. For Netlify local functions, install Netlify CLI and run `npm run dev`.
+- Responsive application interface
+- Business intelligence dashboard
+- Competitor research workspace
+- Research and insights interface
+- Reports and opportunities sections
+- Settings interface
+- Netlify serverless function foundation
+- API status endpoint
+- Health monitoring endpoint
 
-## Netlify setup
-- Create a completely new Netlify site connected to the new GitHub repository.
-- Build command: `npm run build`
-- Publish directory: `public`
-- Functions directory: `netlify/functions`
-- Configure secrets in Netlify environment variables only.
+## Technology
 
-## Founder and customer workspace model
-The intended model is:
-- One founder organisation with exactly four founder seats and full access.
-- Each paying customer organisation gets its own isolated workspace and subscription.
-- Founder seat limits must never be applied globally to customer workspaces.
-- Every server-side read/write must be scoped by authenticated workspace ID.
-- Do not rely on client-provided workspace IDs for authorization.
+- HTML5
+- CSS3
+- JavaScript ES Modules
+- Node.js 20+
+- Netlify Functions
 
-## Payments
-Stripe is not active. Before enabling live charges, the account ownership and legal representative arrangements must be completed by an eligible adult. Store Stripe secrets only in Netlify environment variables. Implement and verify signed webhooks, subscription status enforcement, customer portal and cancellation flows before accepting payments.
+## Project Structure
 
-## AI
-No AI provider is connected by default. Configure a server-side provider adapter and test it before showing generated analysis. Never expose provider keys in browser code.
+```text
+SpyGlass/
+├── README.md
+├── app.js
+├── index.html
+├── netlify.toml
+├── package.json
+├── styles.css
+└── netlify/
+    └── functions/
+        ├── api.mjs
+        └── health.mjs
+```
 
-## Before public launch
-- Implement and test secure authentication, sessions, invitation flows and workspace isolation.
-- Add email verification, password reset, rate limiting and abuse controls.
-- Add database migrations, backups, audit logs and monitoring.
-- Add privacy policy, terms, data retention/deletion processes and customer support.
-- Complete independent security review and end-to-end tests.
+## Local Development
+
+Requirements:
+- Node.js 20 or later
+- npm
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Check the serverless function syntax:
+
+```bash
+npm run build
+```
+
+Start local Netlify development:
+
+```bash
+npm run dev
+```
+
+## API Endpoints
+
+| Endpoint | Purpose |
+|---|---|
+| `/api/status` | API configuration status |
+| `/health` | Basic service health check |
+
+## Architecture and Security
+
+Spyglass is being developed with a workspace-based architecture.
+
+The intended access model includes:
+
+- Four dedicated founder seats.
+- Separate customer organisations.
+- Isolated customer workspaces.
+- Server-side permission checks.
+- Secure handling of AI provider credentials.
+
+Never expose private API keys or database credentials in frontend JavaScript.
+
+## Integrations
+
+Planned integrations include:
+
+- AI provider services
+- Database and persistent storage
+- Authentication
+- Subscription and billing services
+- Business research data providers
+
+These integrations must be implemented and tested before being considered operational.
+
+## Development Status
+
+Spyglass AI 2.0 is currently a development foundation.
+
+The interface and basic serverless endpoints are in place. Authentication, database persistence, real competitor research, AI-powered insights, billing and production security still need implementation and testing.
+
+## Deployment
+
+The project is configured for Netlify.
+
+Build command:
+
+```bash
+npm run build
+```
+
+Publish directory:
+
+```text
+.
+```
+
+Functions directory:
+
+```text
+netlify/functions
+```
+
+Configure all private environment variables through the deployment platform, never in committed source files.
